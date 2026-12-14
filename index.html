@@ -13,7 +13,15 @@
 
   <div class="modes">
     <button id="btn-2j" onclick="setMode(false)" class="active">👥 2 Joueurs</button>
-    <button id="btn-ia" onclick="setMode(true)" class="active">🤖 VS IA</button>
+    <button id="btn-ia" onclick="setMode(true)">🤖 VS IA</button>
+  </div>
+
+  <!-- Sélecteur de niveau IA (visible uniquement en VS IA) -->
+  <div id="difficulty-selector" class="difficulty-box" style="display: none;">
+    <span>Niveau :</span>
+    <button id="diff-facile" onclick="setDifficulty('facile')" class="diff-btn">Facile</button>
+    <button id="diff-moyen" onclick="setDifficulty('moyen')" class="diff-btn active">Moyen</button>
+    <button id="diff-difficile" onclick="setDifficulty('difficile')" class="diff-btn">Difficile 🔥</button>
   </div>
 
   <div class="controls">
