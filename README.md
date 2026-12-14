@@ -19,7 +19,7 @@ Jeu traditionnel sénégalais 3 cailloux vs 3 capsules, revisité web. Inspiré 
 
 | Thème Brique (rue) | Thème Cahier (papier) |
 | :---: | :---: |
-| ![Brique](Images/Brique.png) | ![Papier](Images/Demo3pions.mp4) | 
+| ![Brique](Images/Brique.png) | ![Video](Images/Demo3pions.mp4) | 
 
 
 ### 🎮 Features
